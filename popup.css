@@ -1,0 +1,132 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  color-scheme: light;
+}
+
+body {
+  width: 420px;
+  margin: 0;
+  background: #f7f2e8;
+  color: #211c16;
+  font: 14px/1.4 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.panel {
+  position: relative;
+  padding: 12px;
+}
+
+.settings {
+  position: absolute;
+  top: 8px;
+  right: 10px;
+  min-height: 32px;
+  padding: 4px 10px;
+  border: 1px solid #d6c6ad;
+  border-radius: 999px;
+  background: #fffaf1;
+  color: #725f45;
+  font: inherit;
+  cursor: pointer;
+}
+
+.settings:focus-visible {
+  outline: 2px solid #936213;
+  outline-offset: 2px;
+}
+
+.search-label {
+  display: block;
+  margin: 0 0 8px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #6f604d;
+}
+
+.search {
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 12px;
+  border: 1px solid #d6c6ad;
+  border-radius: 12px;
+  outline: none;
+  background: #fffaf1;
+  color: #211c16;
+  font: inherit;
+}
+
+.search:focus-visible {
+  border-color: #936213;
+  box-shadow: 0 0 0 3px rgba(147, 98, 19, 0.2);
+}
+
+.tabs {
+  display: grid;
+  gap: 4px;
+  max-height: 420px;
+  margin: 10px 0 0;
+  padding: 0;
+  overflow: auto;
+  list-style: none;
+}
+
+.tab-button {
+  display: grid;
+  grid-template-columns: 20px minmax(0, 1fr);
+  gap: 10px;
+  width: 100%;
+  min-height: 44px;
+  padding: 8px 10px;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  background: transparent;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.tab-button:hover,
+.tab-button[aria-selected="true"] {
+  border-color: #e2c994;
+  background: #fff6df;
+}
+
+.tab-button:focus-visible {
+  outline: 2px solid #936213;
+  outline-offset: 2px;
+}
+
+.favicon {
+  width: 16px;
+  height: 16px;
+  margin-top: 2px;
+}
+
+.title,
+.url {
+  display: block;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.title {
+  font-weight: 650;
+}
+
+.url {
+  margin-top: 1px;
+  color: #725f45;
+  font-size: 12px;
+}
+
+.empty {
+  margin: 12px 0 0;
+  color: #725f45;
+}

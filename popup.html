@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Switch Tab</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main class="panel">
+      <label class="search-label" for="search">Pindah ke tab</label>
+      <button id="settings" class="settings" type="button" aria-label="Buka setting">Setting</button>
+      <input id="search" class="search" type="search" placeholder="Cari judul atau URL…" autocomplete="off" spellcheck="false">
+      <p id="empty" class="empty" hidden>Tidak ada tab cocok.</p>
+      <ul id="tabs" class="tabs" aria-label="Daftar tab"></ul>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>

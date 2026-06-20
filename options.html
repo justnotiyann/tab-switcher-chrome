@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Tab Quick Switcher Settings</title>
+    <link rel="stylesheet" href="options.css">
+  </head>
+  <body>
+    <main class="card">
+      <h1>Setting Shortcut</h1>
+      <p>Shortcut ini berlaku untuk overlay di halaman web biasa.</p>
+
+      <label for="shortcut">Shortcut</label>
+      <select id="shortcut">
+        <option value="Ctrl+Shift+K">Ctrl+Shift+K</option>
+        <option value="Ctrl+K">Ctrl+K</option>
+        <option value="Alt+K">Alt+K</option>
+        <option value="Alt+Shift+K">Alt+Shift+K</option>
+      </select>
+
+      <button id="save" type="button">Simpan</button>
+      <button id="browser-shortcuts" class="secondary" type="button">Buka shortcut Chrome</button>
+      <p id="status" class="status" aria-live="polite"></p>
+    </main>
+    <script src="options.js"></script>
+  </body>
+</html>
